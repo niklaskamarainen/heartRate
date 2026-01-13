@@ -7,8 +7,8 @@ export default function App() {
   const ageAsNumber: number =
     !isNaN(Number(age)) === true ? Number(age) : 0
 
-  const lowerHr = ageAsNumber > 0 ? (220 - ageAsNumber ) * 0.65 : 0
-  const upperHr = ageAsNumber > 0 ? (220 - ageAsNumber) * 0.85 : 0
+  const lowerHr: number = ageAsNumber > 0 ? (220 - ageAsNumber ) * 0.65 : 0
+  const upperHr: number = ageAsNumber > 0 ? (220 - ageAsNumber) * 0.85 : 0
 
   return (
     <View style={styles.container}>
